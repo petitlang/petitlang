@@ -2,7 +2,7 @@
 
 Élève-ingénieur à l'ISEP (Paris), parcours génie logiciel. Je construis des produits de bout en bout : firmware embarqué, IA embarquée et applications full-stack.
 
-**Je recherche un stage de fin d'études** d'au moins 6 mois en systèmes embarqués, agents IA ou développement full-stack, début entre février et avril 2027, fin au plus tard fin septembre 2027.
+**Je recherche un stage de fin d'études** d'au moins 6 mois en systèmes embarqués, agents IA ou développement full-stack, début en février 2027, fin au plus tard fin août 2027.
 
 [petitlang.fyi](https://petitlang.fyi/fr/) · [LinkedIn](https://www.linkedin.com/in/mouzheng-li) · [English version](README.md)
 

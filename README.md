@@ -2,7 +2,7 @@
 
 Engineering student at ISEP (Paris), software engineering track. I build products end to end: embedded firmware, on-device AI and full-stack applications.
 
-**Looking for an end-of-studies internship** of at least 6 months in embedded systems, AI agents or full-stack development, starting February to April 2027 and ending by late September 2027.
+**Looking for an end-of-studies internship** of at least 6 months in embedded systems, AI agents or full-stack development, starting in February 2027 and ending by late August 2027.
 
 [petitlang.fyi](https://petitlang.fyi/en/) · [LinkedIn](https://www.linkedin.com/in/mouzheng-li) · [Version française](README.fr.md)
 
