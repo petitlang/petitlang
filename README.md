@@ -13,8 +13,8 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 *Embedded technical lead, Nov 2025 – present. The code is private (client project), so the [case study](https://petitlang.fyi/en/projects/gogodgo/) covers the architecture and results.*
 
 - **Firmware:** nRF54L15 on Zephyr (nRF Connect SDK) with layered architecture, power management, a BLE GATT protocol and OTA updates over BLE (MCUboot, MCUmgr). Host unit tests run in GitHub Actions.
-- **Edge AI:** a 961-parameter network trained in PyTorch on IMU and GNSS data from 15 dogs, then ported to C (about 5 KB of flash). Distance error went from 24% to 9.5% in leave-one-dog-out validation.
-- **Manufacturing:** PCB iterations in KiCad and LCEDA, production test firmware and a Python test station, and a 15-volume technical specification delivered to the client.
+- **Edge AI:** a 961-parameter network trained in PyTorch on IMU and GNSS data from 15 dogs, then ported to C (about 5 KB of flash). Distance error went from 20% to 9.5% in leave-one-dog-out validation.
+- **Manufacturing:** PCB iterations in KiCad and LCEDA, production test firmware and a Python test station, and a 15-volume technical specification, written on our side and revised jointly with the client.
 
 `C` `Zephyr` `nRF54L15` `ESP32-S3` `FreeRTOS` `BLE` `PyTorch` `KiCad` `pytest`
 
