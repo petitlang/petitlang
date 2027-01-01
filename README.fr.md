@@ -20,7 +20,7 @@
 
 ### AgendaX · planning et pointage pour la restauration
 
-*Développeur full-stack et principal contributeur, mai 2026 – aujourd'hui. Code privé, [étude de cas](https://petitlang.fyi/fr/projects/agendax/) et [démo en ligne](https://agendax-test.petitlang.fyi).*
+*Développeur full-stack et principal contributeur, mai 2026 – aujourd'hui. Le code est privé : l'[étude de cas](https://petitlang.fyi/fr/projects/agendax/) présente le produit.*
 
 - Application web et mobile en production chez un client multi-établissements.
 - Génère les plannings selon les postes, les disponibilités et les compétences, dans le respect du droit du travail français (forfait, 35 h).
