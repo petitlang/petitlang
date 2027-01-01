@@ -8,7 +8,7 @@
 
 ## Projets principaux
 
-### GOGODGO · médaille connectée BLE pour chiens
+### <img src="assets/gogodgo.png" width="32" height="32" align="center" alt=""> GOGODGO · médaille connectée BLE pour chiens
 
 *Responsable technique embarqué, nov. 2025 – aujourd'hui. Le code est privé (projet avec une marque partenaire) : l'[étude de cas](https://petitlang.fyi/fr/projects/gogodgo/) présente l'architecture et les résultats.*
 
@@ -18,7 +18,7 @@
 
 `C` `Zephyr` `nRF54L15` `ESP32-S3` `FreeRTOS` `BLE` `PyTorch` `KiCad` `pytest`
 
-### AgendaX · planning et pointage pour la restauration
+### <img src="assets/agendax.png" width="32" height="32" align="center" alt=""> AgendaX · planning et pointage pour la restauration
 
 *Développeur full-stack et principal contributeur, mai 2026 – aujourd'hui. Le code est privé : l'[étude de cas](https://petitlang.fyi/fr/projects/agendax/) présente le produit.*
 
@@ -29,7 +29,7 @@
 
 `Vue 3` `uni-app` `Spring Boot` `PostgreSQL` `Redis` `Docker` `GitHub Actions`
 
-### petitlang.fyi · mon site et mon serveur
+### <img src="assets/petitlang-fyi.svg" width="32" height="32" align="center" alt=""> petitlang.fyi · mon site et mon serveur
 
 *Conception, développement et exploitation, déc. 2026 – aujourd'hui. [Code](https://github.com/petitlang/portfolio) et [supervision en direct](https://petitlang.fyi/fr/ops/).*
 

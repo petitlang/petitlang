@@ -8,7 +8,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 ## Featured projects
 
-### GOGODGO · smart BLE tag for dogs
+### <img src="assets/gogodgo.png" width="32" height="32" align="center" alt=""> GOGODGO · smart BLE tag for dogs
 
 *Embedded technical lead, Nov 2025 – present. The code is private (project with a partner brand), so the [case study](https://petitlang.fyi/en/projects/gogodgo/) covers the architecture and results.*
 
@@ -18,7 +18,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 `C` `Zephyr` `nRF54L15` `ESP32-S3` `FreeRTOS` `BLE` `PyTorch` `KiCad` `pytest`
 
-### AgendaX · scheduling and time tracking for restaurants
+### <img src="assets/agendax.png" width="32" height="32" align="center" alt=""> AgendaX · scheduling and time tracking for restaurants
 
 *Full-stack developer and lead contributor, May 2026 – present. The code is private, so the [case study](https://petitlang.fyi/en/projects/agendax/) presents the product.*
 
@@ -29,7 +29,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 `Vue 3` `uni-app` `Spring Boot` `PostgreSQL` `Redis` `Docker` `GitHub Actions`
 
-### petitlang.fyi · my website and home server
+### <img src="assets/petitlang-fyi.svg" width="32" height="32" align="center" alt=""> petitlang.fyi · my website and home server
 
 *Design, development and operations, Dec 2026 – present. [Code](https://github.com/petitlang/portfolio) and [live ops panel](https://petitlang.fyi/en/ops/).*
 
