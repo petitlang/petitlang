@@ -64,12 +64,12 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 **Java and algorithms**
 - [lab-equipment-audit](https://github.com/petitlang/lab-equipment-audit): equipment loans with a Merkle audit log, in progress
 - [gestionTachesCollaboratives](https://github.com/petitlang/gestionTachesCollaboratives): collaborative task manager with a Kanban board
-- [miniprojet1](https://github.com/petitlang/miniprojet1): airline booking model with unit tests
+- miniprojet1: airline booking model with unit tests
 - [LAB_AdvancedALGO](https://github.com/petitlang/LAB_AdvancedALGO): algorithm exercises
 
 **Web and IoT**
 - [Home4Student](https://github.com/petitlang/Home4Student): student housing site in PHP
-- [LoRaWAN collar](https://github.com/petitlang/I2-Gr1-Porjet_mqtt_arduino_web): Arduino collar sending data over LoRaWAN and MQTT to a Flask page
+- LoRaWAN collar: Arduino collar sending data over LoRaWAN and MQTT to a Flask page
 
 **Data and signal**
 - [Projet_ACP](https://github.com/petitlang/Projet_ACP): principal component analysis and regression in Python

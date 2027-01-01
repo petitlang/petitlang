@@ -64,12 +64,12 @@
 **Java et algorithmique**
 - [lab-equipment-audit](https://github.com/petitlang/lab-equipment-audit) : prêt de matériel avec journal d'audit de Merkle, en cours
 - [gestionTachesCollaboratives](https://github.com/petitlang/gestionTachesCollaboratives) : gestion de tâches collaborative avec tableau Kanban
-- [miniprojet1](https://github.com/petitlang/miniprojet1) : modèle de réservation de vols avec tests unitaires
+- miniprojet1 : modèle de réservation de vols avec tests unitaires
 - [LAB_AdvancedALGO](https://github.com/petitlang/LAB_AdvancedALGO) : exercices d'algorithmique
 
 **Web et IoT**
 - [Home4Student](https://github.com/petitlang/Home4Student) : site de logement étudiant en PHP
-- [Collier LoRaWAN](https://github.com/petitlang/I2-Gr1-Porjet_mqtt_arduino_web) : collier Arduino qui envoie ses données par LoRaWAN et MQTT vers une page Flask
+- Collier LoRaWAN : collier Arduino qui envoie ses données par LoRaWAN et MQTT vers une page Flask
 
 **Données et signal**
 - [Projet_ACP](https://github.com/petitlang/Projet_ACP) : analyse en composantes principales et régression en Python
