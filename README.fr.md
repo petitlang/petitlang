@@ -10,7 +10,7 @@
 
 ### <img src="assets/gogodgo.png" width="32" height="32" align="center" alt=""> GOGODGO · médaille connectée BLE pour chiens
 
-*Cofondateur, responsable hardware, nov. 2025 – aujourd'hui. Le code est privé (projet avec une marque partenaire) : l'[étude de cas](https://petitlang.fyi/fr/projects/gogodgo/) présente l'architecture et les résultats.*
+*Cofondateur, responsable hardware, nov. 2025 – aujourd'hui. Site du produit : [gogodgo.fr](https://www.gogodgo.fr). Le code est privé (projet avec une marque partenaire) : l'[étude de cas](https://petitlang.fyi/fr/projects/gogodgo/) présente l'architecture et les résultats.*
 
 - **Firmware :** nRF54L15 sous Zephyr (nRF Connect SDK), architecture en couches, gestion d'énergie, protocole BLE GATT et mises à jour OTA par BLE (MCUboot, MCUmgr). Tests unitaires sur hôte dans GitHub Actions.
 - **IA embarquée :** réseau de 961 paramètres entraîné sous PyTorch sur des données IMU et GNSS de 15 chiens, puis porté en C (environ 5 Ko de flash). Erreur de distance réduite de 20 % à 9,5 % en validation leave-one-dog-out.
