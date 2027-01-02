@@ -22,7 +22,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 *Full-stack developer and lead contributor, May 2026 – present. The code is private, so the [case study](https://petitlang.fyi/en/projects/agendax/) presents the product.*
 
-- Web and mobile app in production for a multi-site client.
+- Web and mobile app in pilot use with a multi-site client.
 - Generates schedules from roles, availability and skills, and follows French labour rules (forfait, 35-hour week).
 - About 1,850 front-end tests, plus integration tests against real PostgreSQL, Redis and Spring.
 - Built with AI coding agents (Codex, Claude Code) working under written rules, project memory and BDD acceptance tests.

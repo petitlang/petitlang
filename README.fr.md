@@ -22,7 +22,7 @@
 
 *Développeur full-stack et principal contributeur, mai 2026 – aujourd'hui. Le code est privé : l'[étude de cas](https://petitlang.fyi/fr/projects/agendax/) présente le produit.*
 
-- Application web et mobile en production chez un client multi-établissements.
+- Application web et mobile en phase pilote chez un client multi-établissements.
 - Génère les plannings selon les postes, les disponibilités et les compétences, dans le respect du droit du travail français (forfait, 35 h).
 - Environ 1 850 tests front-end, et des tests d'intégration sur PostgreSQL, Redis et Spring réels.
 - Développée avec des agents de code IA (Codex, Claude Code), encadrés par des règles écrites, une mémoire projet et une recette en BDD.
