@@ -20,7 +20,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 ### <img src="assets/agendax.png" width="32" height="32" align="center" alt=""> AgendaX · scheduling and time tracking for restaurants
 
-*Full-stack developer and lead contributor, May 2026 – present. The code is private, so the [case study](https://petitlang.fyi/en/projects/agendax/) presents the product.*
+*Full-stack developer, May 2026 – present. The code is private, so the [case study](https://petitlang.fyi/en/projects/agendax/) presents the product.*
 
 - Web and mobile app in pilot use with a multi-site client.
 - Generates schedules from roles, availability and skills, and follows French labour rules (forfait, 35-hour week).
