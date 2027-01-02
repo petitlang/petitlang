@@ -1,8 +1,8 @@
 # Mouzheng LI
 
-Engineering student at ISEP (Paris), software engineering track. I build products end to end: embedded firmware, on-device AI and full-stack applications.
+Engineering student at ISEP (Paris), software engineering track. I build products end to end, from the specification to production.
 
-**Looking for an end-of-studies internship** of at least 6 months in embedded systems, AI agents or full-stack development, starting in February 2027 and ending by late August 2027.
+**Looking for an end-of-studies internship** of at least 6 months in AI agents, full-stack development or AI product (AI product manager roles), starting in February 2027 and ending by late August 2027.
 
 [petitlang.fyi](https://petitlang.fyi/en/) · [LinkedIn](https://www.linkedin.com/in/mouzheng-li) · [Version française](README.fr.md)
 
@@ -10,7 +10,7 @@ Engineering student at ISEP (Paris), software engineering track. I build product
 
 ### <img src="assets/gogodgo.png" width="32" height="32" align="center" alt=""> GOGODGO · smart BLE tag for dogs
 
-*Embedded technical lead, Nov 2025 – present. The code is private (project with a partner brand), so the [case study](https://petitlang.fyi/en/projects/gogodgo/) covers the architecture and results.*
+*Co-founder and hardware lead, Nov 2025 – present. The code is private (project with a partner brand), so the [case study](https://petitlang.fyi/en/projects/gogodgo/) covers the architecture and results.*
 
 - **Firmware:** nRF54L15 on Zephyr (nRF Connect SDK) with layered architecture, power management, a BLE GATT protocol and OTA updates over BLE (MCUboot, MCUmgr). Host unit tests run in GitHub Actions.
 - **Edge AI:** a 961-parameter network trained in PyTorch on IMU and GNSS data from 15 dogs, then ported to C (about 5 KB of flash). Distance error went from 20% to 9.5% in leave-one-dog-out validation.

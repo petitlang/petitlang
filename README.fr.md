@@ -1,8 +1,8 @@
 # Mouzheng LI
 
-Élève-ingénieur à l'ISEP (Paris), parcours génie logiciel. Je construis des produits de bout en bout : firmware embarqué, IA embarquée et applications full-stack.
+Élève-ingénieur à l'ISEP (Paris), parcours génie logiciel. Je construis des produits de bout en bout, de la spécification à la mise en production.
 
-**Je recherche un stage de fin d'études** d'au moins 6 mois en systèmes embarqués, agents IA ou développement full-stack, début en février 2027, fin au plus tard fin août 2027.
+**Je recherche un stage de fin d'études** d'au moins 6 mois autour des agents IA, du développement full-stack ou du produit IA (type AI Product Manager), début en février 2027, fin au plus tard fin août 2027.
 
 [petitlang.fyi](https://petitlang.fyi/fr/) · [LinkedIn](https://www.linkedin.com/in/mouzheng-li) · [English version](README.md)
 
@@ -10,7 +10,7 @@
 
 ### <img src="assets/gogodgo.png" width="32" height="32" align="center" alt=""> GOGODGO · médaille connectée BLE pour chiens
 
-*Responsable technique embarqué, nov. 2025 – aujourd'hui. Le code est privé (projet avec une marque partenaire) : l'[étude de cas](https://petitlang.fyi/fr/projects/gogodgo/) présente l'architecture et les résultats.*
+*Cofondateur, responsable hardware, nov. 2025 – aujourd'hui. Le code est privé (projet avec une marque partenaire) : l'[étude de cas](https://petitlang.fyi/fr/projects/gogodgo/) présente l'architecture et les résultats.*
 
 - **Firmware :** nRF54L15 sous Zephyr (nRF Connect SDK), architecture en couches, gestion d'énergie, protocole BLE GATT et mises à jour OTA par BLE (MCUboot, MCUmgr). Tests unitaires sur hôte dans GitHub Actions.
 - **IA embarquée :** réseau de 961 paramètres entraîné sous PyTorch sur des données IMU et GNSS de 15 chiens, puis porté en C (environ 5 Ko de flash). Erreur de distance réduite de 20 % à 9,5 % en validation leave-one-dog-out.
